@@ -9,7 +9,7 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Este proyecto es un **comparador lógico de magnitud de 2 bits** sin signo. Su función es comparar dos números binarios de 2 bits llamados **A** (`A1, A0`) y **B** (`B1, B0`), los cuales representan valores del 0 al 3.
+Este proyecto es un **comparador lógico de magnitud de 2 bits** sin signo. Su función es comparar dos números binarios de 2 bits llamados **A** (`A1, A0`) y **B** (B1, B0), los cuales representan valores del 0 al 3.
 
 ## How to test
 
