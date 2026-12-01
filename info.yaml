@@ -1,10 +1,10 @@
 # Tiny Tapeout project information (Wokwi project)
 project:
-  wokwi_id: 482240860289892353
+  wokwi_id: 482236819800778753
   title: "Comparador_logico"
   author: "Sindy_Monjes"
-  discord: "Comparador_logico"
-  description: "Comparar_las_entradas"
+  discord: "Comparador_Logico"
+  description: "Comparar las entradas"
   language: "Wokwi"
   clock_hz: 0
 
