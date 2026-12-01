@@ -3,8 +3,8 @@ project:
   wokwi_id: 482236819800778753
   title: "Comparador_logico"
   author: "Sindy_Monjes"
-  discord: ""
-  description: "Comparar las entradas"
+  discord: "Comparador_logico"
+  description: "Comparar_las_entradas"
   language: "Wokwi"
   clock_hz: 0
 
